@@ -12,10 +12,11 @@ def fnv1a_hash(data, seed=0):
     return hash_
 
 class BloomFilter:
-    """
-    Bloom Filter using:
-    - MurmurHash3 + FNV-1a as hashing functions
-    """
+    '''
+    MurmurHash3 + FNV-1a HASHING
+    n = Number of items expected to be stored in bloom filter
+    fp_prob = False Positive probability
+    '''
 
     def __init__(self, n, fp_prob):
         self.n = n
